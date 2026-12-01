@@ -1,0 +1,8 @@
+Model,Stage,Accuracy
+Extra Trees,Base,0.857
+Extra Trees,Tuned,0.851
+HistGradientBoosting,Base,0.8505
+Random Forest,Base,0.847
+Random Forest,Tuned,0.8465
+HistGradientBoosting,Tuned,0.8445
+Gradient Boosting,Base,0.839

@@ -1,0 +1,8 @@
+Fault Type,Value,Indicator
+Leakage,0.000149274538564892,Leakage flow
+Leakage,1233.0459357186392,Control valve pressure
+Leakage,24.331923114826914,Leakage valve opening
+Blockage,35244.538008002804,Pump 1 pressure
+Blockage,23256.09113559109,Pump 2 pressure
+Blockage,9.406702825951507e-05,Consumer 1 flow
+Blockage,5.79318563525091e-05,Consumer 2 flow

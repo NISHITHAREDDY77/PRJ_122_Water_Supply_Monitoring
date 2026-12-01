@@ -1,0 +1,14 @@
+Summary_Type,Category,Count
+Module,Fault & Disturbance,2360
+Module,Water Quality,10
+Module,WDN Hydraulic Analysis,5
+Status,REQUIRES INSPECTION,2353
+Status,WARNING,6
+Status,ABNORMAL,5
+Status,NORMAL,4
+Status,BLOCKAGE SCENARIO,4
+Status,LEAKAGE SCENARIO,3
+Compliance Screening,SCENARIO FLAG,2360
+Compliance Screening,REQUIRES REVIEW,10
+Compliance Screening,WITHIN PROJECT SCREENING,4
+Compliance Screening,REQUIRES HYDRAULIC REVIEW,1
