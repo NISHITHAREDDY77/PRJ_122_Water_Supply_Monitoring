@@ -77,6 +77,8 @@ PRJ_122_Water_Supply_Monitoring/
 │
 ├── IEEE Research Paper
 └── Water Supply Distribution Report
+└── Final Project Presentation (PPT)
+
 ```
 
 ## Installation and Execution
